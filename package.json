@@ -1,0 +1,36 @@
+{
+	"name": "todoly-backend-workers",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "wrangler dev",
+		"build": "bun build.ts",
+		"deploy": "wrangler deploy",
+		"types": "wrangler types",
+		"check": "wrangler types && vp check",
+		"format": "vp fmt",
+		"test": "bun build.ts && vp test",
+		"typecheck": "wrangler types && vp check --no-fmt --no-lint",
+		"admin": "bun scripts/admin.ts"
+	},
+	"dependencies": {
+		"@elysia/compress": "^2.0.0-beta.2",
+		"@elysia/cors": "2.0.0-rc.1",
+		"elysia": "^2.0.0-rc.13"
+	},
+	"devDependencies": {
+		"@cloudflare/oxlint-config": "0.3.0",
+		"@cloudflare/vite-plugin": "^2.0.0",
+		"@cloudflare/vitest-plugin": "^1.8.3",
+		"cf": "^1.4.0",
+		"esbuild": "^0.28.2",
+		"typescript": "^7.0.2",
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+		"vite-plus": "1.10.0",
+		"vitest": "5.1.2"
+	},
+	"overrides": {
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+		"vitest": "5.1.2"
+	}
+}

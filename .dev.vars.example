@@ -1,0 +1,8 @@
+# Copy to .dev.vars for local development (never commit real secrets).
+# Generate with: openssl rand -base64 48
+JWT_SECRET="replace-with-a-random-secret-of-at-least-32-bytes"
+# Optional overrides for local development:
+# TOKEN_TTL_SECONDS="3600"
+# LOGIN_MAX_FAILURES="5"
+# LOGIN_WINDOW_SECONDS="900"
+# LOGIN_BLOCK_SECONDS="900"

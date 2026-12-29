@@ -1,0 +1,11 @@
+# Third-party skill documentation and unrelated workspace files.
+.agents/
+.claude/
+.aider-desk/
+.github/agents/
+.opencode/agents/
+.cloudflare/
+node_modules/
+dist/
+worker-configuration.d.ts
+skills-lock.json
